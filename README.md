@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/qa-engineer.png" alt="QA Engineer" width="100%" />
+  <img src="assets/qa-engineer.jpg" alt="QA Engineer" width="100%" />
 </div>
 
 <h1 align="center">Александр Малахов</h1>
