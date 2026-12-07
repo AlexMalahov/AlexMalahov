@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://alexmalahov.github.io/"><img alt="Resume" src="https://img.shields.io/badge/Resume-online-1d4ed8?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="mailto:nekord.song@yandex.ru"><img alt="Email" src="https://img.shields.io/badge/Email-write-0f766e?style=for-the-badge&logo=maildotru&logoColor=white"></a>
-  <a href="https://github.com/AlexMalahov/AlexMalahov.github.io"><img alt="Source" src="https://img.shields.io/badge/Source-resume-0f172a?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://alexmalahov.github.io/"><img alt="Резюме" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%B7%D1%8E%D0%BC%D0%B5-alexmalahov.github.io-1d4ed8?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="mailto:nekord.song@yandex.ru"><img alt="Почта" src="https://img.shields.io/badge/%D0%9F%D0%BE%D1%87%D1%82%D0%B0-nekord.song%40yandex.ru-0f766e?style=for-the-badge&logo=maildotru&logoColor=white"></a>
+  <a href="https://github.com/AlexMalahov/AlexMalahov.github.io"><img alt="Исходники" src="https://img.shields.io/badge/GitHub-resume-0f172a?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
 ---
@@ -48,16 +48,9 @@ QA-инженер: 4 года в продуктовой команде B2C-ст�
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
 </p>
 
-### GitHub
-
-<p>
-  <img height="150" alt="Stats" src="https://github-readme-stats.vercel.app/api?username=AlexMalahov&show_icons=true&hide_title=true&hide_border=true&include_all_commits=true&count_private=true">
-  <img height="150" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexMalahov&layout=compact&hide_title=true&hide_border=true">
-</p>
-
 ### Проекты
 
-- **[alexmalahov.github.io](https://alexmalahov.github.io/)** — резюме в браузере (HTML, GitHub Pages)
+- **[alexmalahov.github.io](https://alexmalahov.github.io/)** — резюме в браузере: HTML, GitHub Pages, печатная версия в PDF
 - **[medverse-autotests](https://github.com/AlexMalahov/medverse-autotests)** — API-автотесты: pytest, роли и права, контракты
 
 ---
