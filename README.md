@@ -51,7 +51,7 @@ QA-инженер: 4 года в продуктовой команде B2C-ст�
 ### Проекты
 
 - **[alexmalahov.github.io](https://alexmalahov.github.io/)** — резюме в браузере: HTML, GitHub Pages, печатная версия в PDF
-- **[medverse-autotests](https://github.com/AlexMalahov/medverse-autotests)** — API-автотесты: pytest, роли и права, контракты
+- **[autotests](https://github.com/AlexMalahov/autotests)** — API-автотесты: pytest, аутентификация, роли и права (~315 проверок)
 
 ---
 
