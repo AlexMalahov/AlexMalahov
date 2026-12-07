@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://alexmalahov.github.io/"><img alt="Резюме" src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%B7%D1%8E%D0%BC%D0%B5-alexmalahov.github.io-1d4ed8?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="mailto:nekord.song@yandex.ru"><img alt="Почта" src="https://img.shields.io/badge/%D0%9F%D0%BE%D1%87%D1%82%D0%B0-nekord.song%40yandex.ru-0f766e?style=for-the-badge&logo=maildotru&logoColor=white"></a>
-  <a href="https://github.com/AlexMalahov/AlexMalahov.github.io"><img alt="Исходники" src="https://img.shields.io/badge/GitHub-resume-0f172a?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/AlexMalahov/AlexMalahov.github.io"><img alt="Исходники" src="https://img.shields.io/badge/GitHub-source-0f172a?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
 ---
