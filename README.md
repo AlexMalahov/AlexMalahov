@@ -60,3 +60,9 @@ QA-инженер: 4 года в продуктовой команде B2C-ст�
   <a href="mailto:nekord.song@yandex.ru">nekord.song@yandex.ru</a> ·
   Калининград, UTC+2
 </p>
+
+---
+
+### QA-инструменты
+
+- [Отчётность о проверках: как это устроено](https://alexmalahov.github.io/qa-workspace/) — задание, структура листа отчётности, правила и скрипты ([исходники](https://github.com/AlexMalahov/qa-workspace))
